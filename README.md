@@ -145,7 +145,7 @@ Run the automated checks with:
 python -m unittest discover -s tests -v
 ```
 
-The tests cover selected Python learning examples and static web references. GitHub Actions also compiles all Python scripts and Java examples. The R practical cannot run in CI because R and its packages are not part of this repository's Python environment.
+The tests cover selected Python learning examples and static web references. GitHub Actions also compiles all Python scripts and Java examples. Tests do not load speech models or access audio devices. The R practical cannot run in CI because R and its packages are not part of this repository's Python environment.
 
 ## Projects and Notes
 
