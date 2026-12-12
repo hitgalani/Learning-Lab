@@ -1,6 +1,6 @@
 # Learning Progress Tracker
 
-**Last updated:** 2026-11-25
+**Last updated:** 2026-12-12
 
 Status values:
 
@@ -57,9 +57,10 @@ No course, certification or completed-topic status should be added until the rep
 ## Review Items
 
 - `Washera-Academy/Operations.py` contains an identity comparison example that should use `!=` for integers. This was corrected.
-- Machine-learning scripts create CSV files and display plots. Run them only in an environment with the documented Python packages.
+- Machine-learning scripts may create CSV files and display plots. Run them only in an environment with the documented Python packages.
 - Existing HTML pages contain working learning examples but should receive browser validation before changes are considered complete.
 - Learning scripts in the `Python/` folder include interactive menus and should not be imported as reusable modules until menus are guarded.
+- The R practical's SQLite section uses a temporary table and does not replace rows in an on-disk customer database.
 
 ## Weekly Learning Review
 

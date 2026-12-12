@@ -22,12 +22,8 @@ df = pd.DataFrame(employees)
 
 # df = pd.read_csv("employees.csv")
 df = pd.DataFrame(employees)
-
-print(df)
-
 print(df.head())
-
-print(df.info())
+df.info()
 
 print(df.shape)
 
@@ -131,3 +127,6 @@ plt.show()
 # Step 10: Predict price for a new house
 new_house = pd.DataFrame({"House_Size": [1800]})
 new_price = model.predict(new_house)
+print("\nPredicted price for a 1800 sq. ft. house:")
+print(round(new_price[0], 2))
+print("\nQ2 completed successfully.")
