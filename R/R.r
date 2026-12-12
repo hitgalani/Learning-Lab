@@ -155,20 +155,15 @@ barplot(total_qty$Qty,
 
 # PAPER D - SQLITE DATABASE
 
-# Step 1: Install Packages
-install.packages("DBI")
-install.packages("RSQLite")
-
-# Step 2: Load Packages
+# Install DBI and RSQLite separately before running this section if needed.
 library(DBI)
 library(RSQLite)
 
-# Step 3: Connect to SQLite Database
+# A temporary table avoids modifying a persistent database on disk.
 con <- dbConnect(SQLite(), "customer.db")
 
-# Step 4: Create Customer Table
 dbExecute(con, "
-CREATE TABLE IF NOT EXISTS customer (
+CREATE TEMP TABLE customer (
   CustID INTEGER,
   CustName TEXT,
   Bill REAL,
@@ -177,10 +172,6 @@ CREATE TABLE IF NOT EXISTS customer (
 ")
 
 # Step 5: Insert Sample Data
-dbExecute(con, "
-DELETE FROM customer
-")
-
 dbExecute(con, "
 INSERT INTO customer VALUES
 (1, 'Amit', 500, 'Surat'),

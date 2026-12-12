@@ -212,9 +212,9 @@
         document.getElementById("contactForm").onsubmit = function (event) {
             event.preventDefault();
 
-            var name = document.getElementById("name").value;
+            var name = document.getElementById("name").value.trim();
 
-            document.getElementById("result").innerHTML =
+            document.getElementById("result").textContent =
                 "Thank you, " + name + "! Form submitted successfully.";
         };
     </script>
