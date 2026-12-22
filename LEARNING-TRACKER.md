@@ -29,11 +29,11 @@ Status values:
 
 | Subject | Topic | Evidence |
 |---|---|---|
-| Python | Built-in functions, arithmetic, strings and variables | `Washera-Academy/` and `CS50/CS50-Python/00.py` |
+| Python | Built-in functions, arithmetic, strings and variables | `Washera-Academy/` and `CS50/Python/00.py` |
 | Python | Object-oriented programming | `Python/oops2.py` |
 | Data structures | Stack, queue, deque, sorting and BST | `Python/oops.py` and `Python/oops1.py` |
-| CS50 AI | Uninformed and informed search | `CS50/CS50-Artificial-Intelligence-with-Python/00.py` |
-| CS50 AI | Minimax and alpha-beta | `CS50/CS50-Artificial-Intelligence-with-Python/00.py` |
+| CS50 AI | Uninformed and informed search | `CS50/AI/00.py` |
+| CS50 AI | Minimax and alpha-beta | `CS50/AI/00.py` |
 | Machine Learning | EDA and descriptive statistics | `Machine-Learning/ML.py` and `Machine-Learning/ML1.py` |
 | Machine Learning | Linear and logistic regression | `Machine-Learning/ML1.py` |
 | Machine Learning | One-vs-Rest and softmax multiclass classification | `Machine-Learning/ML1.py` |

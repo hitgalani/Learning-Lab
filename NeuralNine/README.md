@@ -8,7 +8,7 @@ This folder contains a simple NeuralNine Python beginner tutorial example.
 
 | File | Topic |
 |---|---|
-| [`Python-Beginner-Tutorial/00.py`](Python-Beginner-Tutorial/00.py) | Python Hello World |
+| [`Python-Basics/00.py`](Python-Basics/00.py) | Python Hello World |
 
 ## Learning status
 

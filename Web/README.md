@@ -13,7 +13,7 @@ This folder contains HTML, CSS, Bootstrap and JavaScript exercises.
 | [`Webcomplit.html`](Webcomplit.html) | College website with navigation, courses and contact form |
 | [`Webside.html`](Webside.html) | Smaller college or landing-page exercise |
 | [`bootstrap/`](bootstrap/) | Local Bootstrap and jQuery assets |
-| [`image/`](image/) | Images used by the web exercises |
+| [`images/`](images/) | Images used by the web exercises |
 
 ## Learning status
 
