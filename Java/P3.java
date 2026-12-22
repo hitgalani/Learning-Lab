@@ -8,5 +8,6 @@ public class P3 {
         System.out.println("Ans is "+(a*=40));
         System.out.println("Ans is "+(a/=40));
         System.out.println("Ans is "+(a%2));
+        
     }
 }
